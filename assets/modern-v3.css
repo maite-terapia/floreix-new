@@ -2594,3 +2594,17 @@ body.premium-site.floreix-home .floreix-service-card .elementor-widget-image img
 body.premium-site .premium-footer-brand img {
   filter:brightness(0) invert(1)!important; width:156px!important; max-width:156px!important;
 }
+
+
+/* V16 — original purple brand on unified pale green footer. */
+body.premium-site #colophon, body.premium-site .premium-footer {
+ background:#dce9df!important; color:#20483b!important;
+}
+body.premium-site .premium-footer-brand, body.premium-site .premium-footer-brand img,
+body.premium-site header .custom-logo-link, body.premium-site header .custom-logo-link img {
+ background:transparent!important; border:0!important; box-shadow:none!important; filter:none!important; border-radius:0!important;
+}
+body.premium-site .premium-footer-nav a, body.premium-site .premium-footer-meta span,
+body.premium-site .premium-footer-meta a {color:#20483b!important;}
+body.premium-site .premium-footer-meta {border-top:1px solid rgba(32,72,59,.22)!important;}
+body.premium-site .premium-footer-brand img {width:168px!important;max-width:100%!important;height:auto!important;}
