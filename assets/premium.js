@@ -6,17 +6,20 @@
   // same files live at the root. Never fetch images from the retired hostname.
   const BASE = location.hostname === 'maite-terapia.github.io' ? '/floreix-new/' : '/';
   const ASSET_BASE = BASE;
-  const ORIGINAL_LOGO = ASSET_BASE + 'assets/logo-floreix-nou-v2.png';
+  const ORIGINAL_LOGO = ASSET_BASE + 'assets/logo-floreix-clean.png';
   const MAITE_HOME = ASSET_BASE + 'assets/maite-sobre-nosotros.webp';
   const COPC = ASSET_BASE + 'assets/media/6183bb14d3-captura-de-pantalla-2024-02-17-a-las-17-43-10.png';
   const UB = ASSET_BASE + 'assets/media/8fd1e50daf-ub-logo.png';
   const UOC = ASSET_BASE + 'assets/media/949c1fe0d7-uoc-masterbrand-2linies-posititiu.webp';
-  const THERAPY_INDIVIDUAL = ASSET_BASE + 'assets/media/f61335f8db-terapia-individual-ros.webp';
-  const THERAPY_COUPLE = ASSET_BASE + 'assets/media/878e253f27-chatgpt-image-mar-11-2026-12-54-39-pm.webp';
-  const THERAPY_FAMILY = ASSET_BASE + 'assets/media/3d1b1a9313-sesion-de-terapia-familiar-sonriente.webp';
+  const THERAPY_INDIVIDUAL = 'https://images.pexels.com/photos/8430303/pexels-photo-8430303.jpeg?auto=compress&cs=tinysrgb&w=1400';
+  const THERAPY_COUPLE = 'https://images.pexels.com/photos/8560013/pexels-photo-8560013.jpeg?auto=compress&cs=tinysrgb&w=1400';
+  const THERAPY_FAMILY = 'https://images.pexels.com/photos/5336930/pexels-photo-5336930.jpeg?auto=compress&cs=tinysrgb&w=1400';
   const MAITE_ABOUT = ASSET_BASE + 'assets/maite-sobre-nosotros.webp';
   const FEATF_LOGO = ASSET_BASE + 'assets/logo-featf.jpg';
   const KINE_LOGO = ASSET_BASE + 'assets/logo-kine.jpg';
+  const HOME_PSYCH = 'https://images.pexels.com/photos/8430303/pexels-photo-8430303.jpeg?auto=compress&cs=tinysrgb&w=1400';
+  const HOME_MINDFUL = 'https://images.pexels.com/photos/2908175/pexels-photo-2908175.jpeg?auto=compress&cs=tinysrgb&w=1400';
+  const HOME_NATURE = ASSET_BASE + 'assets/media/6af9cf919c-foto-grupo.webp';
 
   const rawPath = location.pathname.replace(/^\/floreix-new/, '') || '/';
   const isSpanish = document.documentElement.lang.toLowerCase().startsWith('es') || rawPath.startsWith('/es/');
@@ -87,6 +90,9 @@
   forceImage('.elementor-element[data-id="559f9e3"] img', THERAPY_INDIVIDUAL);
   forceImage('.elementor-element[data-id="b794155"] img', THERAPY_COUPLE);
   forceImage('.elementor-element[data-id="04d75c5"] img', THERAPY_FAMILY);
+  forceImage('.elementor-element[data-id="bff2ac9"] img', HOME_PSYCH);
+  forceImage('.elementor-element[data-id="1e4bc45"] img', HOME_MINDFUL);
+  forceImage('.elementor-element[data-id="6b792a3"] img', HOME_NATURE);
 
 
   /* Ensure testimonial contrast regardless of copied Elementor inline styles. */
