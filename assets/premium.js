@@ -13,13 +13,13 @@
   const COPC = ASSET_BASE + 'assets/media/6183bb14d3-captura-de-pantalla-2024-02-17-a-las-17-43-10.png';
   const UB = ASSET_BASE + 'assets/media/8fd1e50daf-ub-logo.png';
   const UOC = ASSET_BASE + 'assets/media/949c1fe0d7-uoc-masterbrand-2linies-posititiu.webp';
-  const THERAPY_INDIVIDUAL = 'https://images.pexels.com/photos/8430303/pexels-photo-8430303.jpeg?auto=compress&cs=tinysrgb&w=1400';
+  const THERAPY_INDIVIDUAL = NOTES_PHOTO;
   const THERAPY_COUPLE = 'https://images.pexels.com/photos/8560013/pexels-photo-8560013.jpeg?auto=compress&cs=tinysrgb&w=1400';
   const THERAPY_FAMILY = 'https://images.pexels.com/photos/5336930/pexels-photo-5336930.jpeg?auto=compress&cs=tinysrgb&w=1400';
   const MAITE_ABOUT = ASSET_BASE + 'assets/maite-sobre-nosotros.webp';
   const FEATF_LOGO = ASSET_BASE + 'assets/logo-featf.jpg';
   const KINE_LOGO = ASSET_BASE + 'assets/logo-kine.jpg';
-  const HOME_PSYCH = 'https://images.pexels.com/photos/8430303/pexels-photo-8430303.jpeg?auto=compress&cs=tinysrgb&w=1400';
+  const HOME_PSYCH = NOTES_PHOTO;
   const HOME_MINDFUL = 'https://images.pexels.com/photos/2908175/pexels-photo-2908175.jpeg?auto=compress&cs=tinysrgb&w=1400';
   const HOME_NATURE = ASSET_BASE + 'assets/media/6af9cf919c-foto-grupo.webp';
 
