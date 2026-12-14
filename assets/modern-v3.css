@@ -2555,3 +2555,42 @@ body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elemento
     padding-bottom:28px!important;
   }
 }
+
+
+/* V15 — fix live screenshot card edges, portrait framing and footer contrast. */
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="ea32f63"] .elementor-inner-column>.elementor-widget-wrap,
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-inner-column>.elementor-widget-wrap {
+  padding:0 0 30px!important; box-sizing:border-box!important; align-content:flex-start!important;
+}
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="ea32f63"] .elementor-widget-image,
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-image {
+  width:100%!important; max-width:100%!important; flex:0 0 auto!important;
+  align-self:stretch!important; margin:0!important; padding:0!important;
+}
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="ea32f63"] .elementor-widget-image .elementor-widget-container,
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-image .elementor-widget-container {
+  width:100%!important; max-width:100%!important; margin:0!important; padding:0!important;
+}
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="ea32f63"] .elementor-widget-image img,
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-image img {
+  width:100%!important; max-width:100%!important; height:auto!important; min-height:0!important;
+  max-height:none!important; aspect-ratio: 4 / 3; object-fit:cover!important; object-position:50% 25%!important;
+  margin:0!important; display:block!important;
+}
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-inner-column:first-child .elementor-widget-image img {object-position:50% 85%!important}
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="ea32f63"] .elementor-widget-heading, body.premium-site.floreix-psychotherapy .elementor-element[data-id="ea32f63"] .elementor-widget-image-box,
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-heading, body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-image-box {
+  box-sizing:border-box!important; width:100%!important; padding-inline:24px!important;
+}
+body.premium-site.floreix-home .floreix-service-card > .elementor-widget-wrap {
+  height:auto!important; min-height:100%!important; box-sizing:border-box!important;
+  padding:12px 12px 38px!important;
+}
+body.premium-site.floreix-home .floreix-service-card .elementor-widget-image-box { margin-bottom:0!important; padding-bottom:12px!important; }
+body.premium-site.floreix-home .floreix-service-card .elementor-image-box-description {margin-bottom:0!important;}
+body.premium-site.floreix-home .floreix-service-card .elementor-widget-image img {
+  height:auto!important; max-height:none!important; aspect-ratio:4 / 3; object-position:50% 25%!important;
+}
+body.premium-site .premium-footer-brand img {
+  filter:brightness(0) invert(1)!important; width:156px!important; max-width:156px!important;
+}
