@@ -6,7 +6,9 @@
   // same files live at the root. Never fetch images from the retired hostname.
   const BASE = location.hostname === 'maite-terapia.github.io' ? '/floreix-new/' : '/';
   const ASSET_BASE = BASE;
-  const ORIGINAL_LOGO = ASSET_BASE + 'assets/logo-floreix-clean.png';
+  const ORIGINAL_LOGO = ASSET_BASE + 'assets/floreix-logo-original.png';
+  const LOGO_FALLBACK = ASSET_BASE + 'assets/logo-floreix-clean.png';
+  const NOTES_PHOTO = ASSET_BASE + 'assets/floreix-tomando-notas.jpeg';
   const MAITE_HOME = ASSET_BASE + 'assets/maite-sobre-nosotros.webp';
   const COPC = ASSET_BASE + 'assets/media/6183bb14d3-captura-de-pantalla-2024-02-17-a-las-17-43-10.png';
   const UB = ASSET_BASE + 'assets/media/8fd1e50daf-ub-logo.png';
@@ -61,6 +63,7 @@
 
   /* Always use the original Floreix logo and its real colour. */
   document.querySelectorAll('header .custom-logo').forEach(img => {
+    img.addEventListener('error', () => { img.src = LOGO_FALLBACK; }, { once:true });
     img.src = ORIGINAL_LOGO;
     img.removeAttribute('srcset');
     img.removeAttribute('sizes');
@@ -94,6 +97,14 @@
   forceImage('.elementor-element[data-id="1e4bc45"] img', HOME_MINDFUL);
   forceImage('.elementor-element[data-id="6b792a3"] img', HOME_NATURE);
 
+
+  /* Prefer the supplied real photograph when present, preserving the existing image until uploaded. */
+  const notesProbe = new Image();
+  notesProbe.onload = () => {
+    forceImage('.elementor-element[data-id="bff2ac9"] img', NOTES_PHOTO, 'Maite Tacias prenent notes a la consulta');
+    forceImage('.elementor-element[data-id="559f9e3"] img', NOTES_PHOTO, 'Maite Tacias prenent notes a la consulta');
+  };
+  notesProbe.src = NOTES_PHOTO;
 
   /* Ensure testimonial contrast regardless of copied Elementor inline styles. */
   const testimonial = document.querySelector('.elementor-element[data-id="2d8ba58"]');
@@ -244,7 +255,7 @@
   footer.innerHTML = `
     <div class="premium-footer-inner">
       <a class="premium-footer-brand" href="${isSpanish ? BASE + 'es/' : BASE}" aria-label="Floreix">
-        <img src="${ORIGINAL_LOGO}" alt="Floreix" width="126" height="52">
+        <img src="${ORIGINAL_LOGO}" alt="Floreix" width="1944" height="809" onerror="this.onerror=null;this.src=\'${LOGO_FALLBACK}\'">
       </a>
       <nav class="premium-footer-nav" aria-label="${isSpanish ? 'Navegación del pie' : 'Navegació del peu'}">
         ${footerLinks.map(([label, href]) => `<a href="${href}">${label}</a>`).join('')}
