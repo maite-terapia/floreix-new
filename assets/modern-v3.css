@@ -2608,3 +2608,15 @@ body.premium-site .premium-footer-nav a, body.premium-site .premium-footer-meta 
 body.premium-site .premium-footer-meta a {color:#20483b!important;}
 body.premium-site .premium-footer-meta {border-top:1px solid rgba(32,72,59,.22)!important;}
 body.premium-site .premium-footer-brand img {width:168px!important;max-width:100%!important;height:auto!important;}
+
+
+/* V17 — white footer, consistent with the header; preserve original logo colors. */
+body.premium-site #colophon, body.premium-site .premium-footer {
+ background:#fff!important; color:#20483b!important;
+ border:1px solid rgba(32,72,59,.10)!important;
+}
+body.premium-site .premium-footer-brand img,
+body.premium-site header .custom-logo-link img {
+ filter:none!important; background:transparent!important; border:0!important;
+ box-shadow:none!important; border-radius:0!important; object-fit:contain!important;
+}
