@@ -6,9 +6,9 @@
   // same files live at the root. Never fetch images from the retired hostname.
   const BASE = location.hostname === 'maite-terapia.github.io' ? '/floreix-new/' : '/';
   const ASSET_BASE = BASE;
-  const ORIGINAL_LOGO = ASSET_BASE + 'assets/floreix-logo-original.png';
+  const ORIGINAL_LOGO = ASSET_BASE + 'assets/Logotipo%20Floreix%20transparente.png';
   const LOGO_FALLBACK = ASSET_BASE + 'assets/logo-floreix-clean.png';
-  const NOTES_PHOTO = ASSET_BASE + 'assets/floreix-tomando-notas.jpeg';
+  const NOTES_PHOTO = ASSET_BASE + 'assets/foto_escrivint_consulta.jpeg';
   const MAITE_HOME = ASSET_BASE + 'assets/maite-sobre-nosotros.webp';
   const COPC = ASSET_BASE + 'assets/media/6183bb14d3-captura-de-pantalla-2024-02-17-a-las-17-43-10.png';
   const UB = ASSET_BASE + 'assets/media/8fd1e50daf-ub-logo.png';
