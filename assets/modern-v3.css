@@ -2476,3 +2476,82 @@ body .elementor-11 section.elementor-element[data-id="b991a90"] .elementor-eleme
   justify-content:center!important;
   width:100%!important;
 }
+
+
+/* V14 — 2026-12-14 visual polish requested after live review. */
+/* Footer: use the cleaned transparent logo without the visible image canvas/margin. */
+body.premium-site .premium-footer-brand{
+  max-width:170px!important;
+  overflow:visible!important;
+}
+body.premium-site .premium-footer-brand img{
+  display:block!important;
+  width:168px!important;
+  max-width:168px!important;
+  height:auto!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+  background:transparent!important;
+}
+
+/* Homepage service cards: give the copy breathing room at the bottom. */
+body.premium-site.floreix-home .floreix-service-card > .elementor-widget-wrap{
+  padding-bottom:34px!important;
+}
+body.premium-site.floreix-home .floreix-service-card .elementor-widget-image-box:last-child{
+  margin-bottom:0!important;
+}
+body.premium-site.floreix-home .floreix-service-card .elementor-image-box-content{
+  padding-bottom:8px!important;
+}
+
+/* Real-photo cards: consistent, natural crop and no white seams. */
+body.premium-site.floreix-home .elementor-element[data-id="bff2ac9"] .elementor-widget-container,
+body.premium-site.floreix-home .elementor-element[data-id="1e4bc45"] .elementor-widget-container,
+body.premium-site.floreix-home .elementor-element[data-id="6b792a3"] .elementor-widget-container,
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="559f9e3"] .elementor-widget-container,
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="b794155"] .elementor-widget-container,
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="04d75c5"] .elementor-widget-container{
+  overflow:hidden!important;
+}
+body.premium-site.floreix-home .elementor-element[data-id="bff2ac9"] img,
+body.premium-site.floreix-home .elementor-element[data-id="1e4bc45"] img,
+body.premium-site.floreix-home .elementor-element[data-id="6b792a3"] img,
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="559f9e3"] img,
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="b794155"] img,
+body.premium-site.floreix-psychotherapy .elementor-element[data-id="04d75c5"] img{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  object-fit:cover!important;
+  object-position:center center!important;
+}
+
+/* Nature session cards: fill the complete card width and center the crop. */
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-image{
+  width:calc(100% + 48px)!important;
+  max-width:none!important;
+  margin-left:-24px!important;
+  margin-right:-24px!important;
+  overflow:hidden!important;
+}
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-image .elementor-widget-container{
+  width:100%!important;
+  max-width:none!important;
+  overflow:hidden!important;
+}
+body.premium-site.floreix-nature .elementor-element[data-id="713a3c2"] .elementor-widget-image img{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  height:260px!important;
+  object-fit:cover!important;
+  object-position:center center!important;
+  margin:0!important;
+}
+
+@media(max-width:921px){
+  body.premium-site.floreix-home .floreix-service-card > .elementor-widget-wrap{
+    padding-bottom:28px!important;
+  }
+}
